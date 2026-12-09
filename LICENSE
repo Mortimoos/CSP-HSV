@@ -1,0 +1,62 @@
+CSP COLOR PICKER SOURCE-AVAILABLE LICENSE
+Version 1.0, 9 December 2026
+
+Copyright (c) 2026 Mortimoos. All rights reserved except as granted below.
+
+1. Scope
+"Software" means the original CSP Color Picker code and accompanying materials
+provided by Mortimoos under this license, in source or executable form.
+"Modified Version" means a modification or derivative work of the Software.
+Third-party components are excluded and retain their own licenses.
+
+2. Permission to use, study and modify
+You may use, copy, inspect and modify the Software for personal, educational,
+nonprofit and commercial activities, including professional artwork and paid
+client work. You may create and use Modified Versions for those purposes.
+Artwork and other creative output produced using the Software are not covered
+by this license. You may sell and license that output without restriction from
+this license or any payment to Mortimoos.
+
+3. Free redistribution
+You may redistribute the Software and Modified Versions, in source or binary
+form, only without charge and subject to this license. Include this license,
+the original copyright notices and applicable third-party notices. Clearly
+identify your modifications and do not imply that Mortimoos endorses them.
+Recipients receive these permissions directly from the copyright holder.
+
+4. No sale or paid access
+Without separate written permission from Mortimoos, you may not sell, rent,
+sublicense for a fee, or charge for copies of, downloads of, or access to the
+Software or Modified Versions. You may not include them in a paid software
+product, paid bundle or subscription, or provide their functionality as a paid
+hosted service. This does not prohibit using the Software in your business,
+selling artwork made with it, or charging for genuinely separate services that
+do not condition access to a copy of the Software on payment.
+Voluntary donations are permitted only when receipt and use of the Software
+are not conditional on a donation and donors receive no paid software access.
+
+5. Third-party rights and earlier grants
+These restrictions apply only to rights controlled by Mortimoos in the Software.
+They do not restrict rights granted under third-party licenses, including rights
+to modify, replace, reverse engineer for debugging such modifications, or
+redistribute third-party libraries as their licenses permit. If third-party
+terms require additional rights for those components, those terms control.
+This license does not revoke rights validly granted under an earlier license.
+No trademark rights or endorsement are granted. Mortimoos may offer the Software
+under other terms separately. Rights not expressly granted are reserved.
+
+6. Termination
+Your permissions terminate if you violate this license. After written notice
+of a first violation, permissions are reinstated if you cure the violation
+within 30 days. Termination does not affect compliant downstream recipients.
+
+7. Disclaimer
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT
+PERMITTED BY LAW, IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+This is a custom source-available license, not an OSI-approved open-source license.

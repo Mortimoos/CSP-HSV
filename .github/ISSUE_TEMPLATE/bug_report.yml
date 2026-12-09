@@ -1,0 +1,80 @@
+name: Bug report
+description: Report a reproducible problem with CSP Color Picker
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve CSP Color Picker. Please avoid attaching CSP binaries, credentials, or private artwork.
+
+  - type: input
+    id: picker-version
+    attributes:
+      label: Picker version
+      description: The release tag or version shown in Settings.
+      placeholder: 8.7
+    validations:
+      required: true
+
+  - type: input
+    id: csp-version
+    attributes:
+      label: Clip Studio Paint version
+      placeholder: 4.0.10 x64
+    validations:
+      required: true
+
+  - type: dropdown
+    id: integration-mode
+    attributes:
+      label: Integration mode
+      options:
+        - Auto
+        - Direct
+        - Legacy CV
+        - Unknown
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Windows and input device
+      description: Include Windows version and mouse/tablet model when relevant.
+      placeholder: Windows 11 24H2, Huion Kamvas Pro 16
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the behavior and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. Open CSP and show Color Wheel
+        2. Start the picker
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostic
+    attributes:
+      label: Backend diagnostic
+      description: Copy the CSP integration diagnostic from Settings, if available.
+      render: text
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I tested with CSP's docked Color Wheel visible.
+        - label: I confirmed CSP and the picker run at the same privilege level.
+        - label: I searched for an existing report of this problem.
