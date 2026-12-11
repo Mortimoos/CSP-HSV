@@ -18,5 +18,5 @@ try {
     if ($LASTEXITCODE -ne 0) { throw "PyInstaller failed" }
     & $BuildPython scripts/package_release.py
     if ($LASTEXITCODE -ne 0) { throw "Release packaging failed" }
-    Write-Host "Release package: dist\CSP-Color-Picker-8.7-Windows-x64.zip"
+    Write-Host "Release package: dist\CSP-Color-Picker-8.7.1-Windows-x64.zip"
 } finally { Pop-Location }

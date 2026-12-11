@@ -1,4 +1,17 @@
-# Release verification — v8.7
+# Release verification
+
+## v8.7.1 icon update — 11 December 2026
+
+- All 12 original automated tests and the native synthetic UI-thread test passed.
+- Windows package built successfully; its 1,143 archive entries passed the package audit.
+- All seven embedded executable icon images exactly match the generated ICO
+  (16, 24, 32, 48, 64, 128 and 256 pixels). The bundled runtime ICO also matches.
+- Windows successfully loaded the runtime icon through the application's tray
+  icon loader. No desktop application interaction was needed for these checks.
+- Application windows now inherit the icon; color controls and palette layout
+  were not changed. Real CSP/tablet interaction was not retested for this update.
+
+## v8.7 verification
 
 ## Application checks
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.7.1] - 2026-12-11
+
+- Add the new color-wheel application icon to the Windows executable, tray and
+  application windows, with multiple resolutions for Windows scaling.
+- Bundle the icon for both source and packaged launches and show it in the README.
+- Preserve the existing color picker behavior and palette layout.
+
 ## [8.7] - Public release preparation
 
 - Make the existing application source available under a custom license that

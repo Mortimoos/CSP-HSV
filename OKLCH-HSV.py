@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-CSP Color Picker v8.7 — HSV + OKLCH
+CSP Color Picker v8.7.1 — HSV + OKLCH
 ===================================
 
 Windows companion picker for Clip Studio Paint.
@@ -97,7 +97,10 @@ APP_NAME = "CSP Color Picker"
 APP_DIR = Path(os.environ.get("APPDATA", Path.home())) / "CSP OKLCH Picker"
 CONFIG_FILE = APP_DIR / "config.json"
 KOFI_URL = "https://ko-fi.com/mortimyr"
-APP_VERSION = "8.7"
+APP_VERSION = "8.7.1"
+# PyInstaller sets _MEIPASS to the unpacked application resources.
+RESOURCE_DIR = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
+APP_ICON = RESOURCE_DIR / "assets" / "csp-color-picker.ico"
 
 CSP_CLASS = "742DEA58-ED6B-4402-BC11-20DFC6D08040"
 
@@ -1337,6 +1340,9 @@ class PickerApp:
 
         self.root = tk.Tk()
         self.root.withdraw()
+        if APP_ICON.is_file():
+            # Apply to this root and all subsequently created Toplevel windows.
+            self.root.iconbitmap(default=str(APP_ICON))
 
         # The direct backend owns its native bridge on a local worker so CSP's
         # bounded UI-thread acknowledgement can never stall Tk or pen input.
@@ -4014,6 +4020,16 @@ class PickerApp:
 
     def _load_tray_icon(self):
         try:
+            if APP_ICON.is_file():
+                return win32gui.LoadImage(
+                    0, str(APP_ICON), win32con.IMAGE_ICON,
+                    win32api.GetSystemMetrics(win32con.SM_CXSMICON),
+                    win32api.GetSystemMetrics(win32con.SM_CYSMICON),
+                    win32con.LR_LOADFROMFILE,
+                )
+        except Exception:
+            pass
+        try:
             module_path = (
                 sys.executable if getattr(sys, "frozen", False) else sys.argv[0]
             )
@@ -4145,7 +4161,7 @@ class PickerApp:
 
     def run(self):
         print()
-        print("CSP Color Picker v8.7 — HSV + OKLCH")
+        print("CSP Color Picker v8.7.1 — HSV + OKLCH")
         print("-----------------------------------")
         print(f"Ctrl+Alt+Shift+{self.settings['picker_hotkey_key']} : open/close picker")
         print(f"Ctrl+Alt+Shift+{self.settings['detect_hotkey_key']} : force Color Wheel re-detection")

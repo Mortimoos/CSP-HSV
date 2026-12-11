@@ -13,7 +13,7 @@ body:
     attributes:
       label: Picker version
       description: The release tag or version shown in Settings.
-      placeholder: 8.7
+      placeholder: 8.7.1
     validations:
       required: true
 

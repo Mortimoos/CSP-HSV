@@ -1,3 +1,5 @@
+<img src="assets/csp-color-picker.png" width="96" height="96" alt="CSP Color Picker icon">
+
 # CSP Color Picker
 
 **HSV familiarity. OKLCH control. A floating palette for Clip Studio Paint.**
@@ -22,7 +24,7 @@ colors with Clip Studio Paint on Windows.
 
 ## Download and run
 
-Download `CSP-Color-Picker-8.7-Windows-x64.zip` from
+Download `CSP-Color-Picker-8.7.1-Windows-x64.zip` from
 [Releases](https://github.com/Mortimoos/CSP-HSV/releases), extract it, and run
 `CSP-Color-Picker.exe`. **Python is not required for the packaged app.**
 
